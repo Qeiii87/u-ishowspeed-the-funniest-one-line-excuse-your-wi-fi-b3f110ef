@@ -1,16 +1,15 @@
 # The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping
 
-[![Competition](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/badge)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
-[![Rank](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/rank.svg?owner=Qeiii87&repo=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
-[![Reward](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/reward.svg?owner=Qeiii87&repo=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Qeiii87/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Qeiii87/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
 
-A tiny program that writes one funny line — the excuse your Wi-Fi gave for
-dropping the connection, in the router's own voice — to `/output/entry.txt`.
+Entry for the [make.fun bounty](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef): "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping".
 
-Run it with:
+## What it does
 
-```sh
-node main.ts
-```
+`main.ts` writes one funny line (121 chars) to `/output/entry.txt` — the Wi-Fi's own excuse for dropping the connection.
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef).
+## The entry
+
+> I didn't drop you — your neighbour's microwave fired up on channel 6, and honestly, it has 800 watts and I have feelings.
